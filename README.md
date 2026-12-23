@@ -34,6 +34,7 @@
 - [📈 Star History](#-star-history)
 - [🤝 How to Contribute](#-how-to-contribute)
 - [📄 Disclaimer](#-disclaimer)
+- [NestPlot](https://nestplot.com) - Operator software for property management, self-storage, parking and RV/boat — tenants pay you directly through your own Stripe (0% platform fee).
 
 ---
 
